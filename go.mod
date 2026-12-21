@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/BurntSushi/toml v1.6.0
-	github.com/bytedance/sonic v1.15.5
+	github.com/bytedance/sonic v1.16.0
 	github.com/gofiber/fiber/v3 v3.7.0
 	github.com/matzefriedrich/parsley v1.7.2
 	github.com/redis/rueidis v1.0.80
