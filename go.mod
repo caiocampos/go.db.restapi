@@ -7,7 +7,7 @@ require (
 	github.com/bytedance/sonic v1.16.0
 	github.com/gofiber/fiber/v3 v3.8.0
 	github.com/matzefriedrich/parsley v1.7.2
-	github.com/redis/rueidis v1.0.80
+	github.com/redis/rueidis v1.0.81
 	github.com/valkey-io/valkey-go v1.0.81
 	go.mongodb.org/mongo-driver v1.17.10
 )
